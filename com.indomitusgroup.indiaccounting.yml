@@ -73,6 +73,6 @@ modules:
       # search-and-replace near this file: the 2.0.0 Flathub build failed
       # because a replace landed on leptonica's checksum instead of this one.
       - type: archive
-        url: https://downloads.indomitusgroup.com/indiaccounting/indiaccounting-2.2.3-linux-x86_64.tar.gz
-        sha256: 092058ebd46ea986fcbdb129d43d4b9ceb0866a548b27b5689aaac7c672accbc
+        url: https://downloads.indomitusgroup.com/indiaccounting/indiaccounting-2.2.5-linux-x86_64.tar.gz
+        sha256: ef537459e00addf4cc13b42e0bd26e6a3bfb1c33af2a272f2746303c762b2641
 
